@@ -1,0 +1,401 @@
+flight_id,flight_date,destination,aircraft,carrier,departure_slot,weather,catering,seats,passengers,distance_km,block_min,departure_delay,taxi_out_min,meal_cost,arrival_delay
+95001,2025-03-02,Milan,narrow-body,low-cost,early morning,fog,meal,120,104,1190,130,10,19,8.9,0
+95002,2025-03-04,Frankfurt,wide-body,network,morning,rain,none,330,292,1350,153,15,--,--,13
+95003,2025-03-05,Vienna,narrow-body,charter,morning,clear,meal,220,199,800,--,0,--,9.8,-12
+95004,2025-03-06,Vienna,narrow-body,charter,early morning,fog,meal,76,66,780,--,13,14,7.8,16
+95005,2025-03-07,Istanbul,narrow-body,low-cost,morning,snow,meal,180,162,530,64,3,6,6.0,-13
+95006,2025-03-07,Venice,narrow-body,network,night,clear,snack,120,105,910,104,10,19,2.8,4
+95007,2025-03-09,Eindhoven,narrow-body,charter,night,rain,none,220,190,1660,--,0,3,--,2
+95008,2025-03-10,Vienna,narrow-body,charter,early morning,rain,meal,144,124,790,95,36,12,6.8,28
+95009,2025-03-11,Vienna,narrow-body,low-cost,early morning,rain,meal,120,104,790,89,30,17,9.8,28
+95010,2025-03-12,Budapest,narrow-body,charter,early morning,clear,snack,220,190,560,--,19,8,3.1,-1
+95011,2025-03-13,Prague,narrow-body,charter,morning,snow,snack,144,132,1020,--,42,8,3.1,34
+95012,2025-03-14,Venice,wide-body,network,morning,fog,none,348,316,900,110,7,10,--,1
+95013,2025-03-15,Memmingen,narrow-body,charter,afternoon,clear,snack,180,164,1150,--,10,5,3.3,-6
+95014,2025-03-16,Rome,narrow-body,charter,evening,clear,snack,120,111,680,--,7,15,2.4,13
+95015,2025-03-16,Milan,narrow-body,charter,early morning,clear,none,120,106,1160,132,12,32,--,10
+95016,2025-03-18,Ljubljana,narrow-body,low-cost,early morning,clear,snack,120,108,790,95,27,5,2.5,15
+95017,2025-03-18,Milan,narrow-body,low-cost,morning,--,none,120,108,1140,122,41,5,--,35
+95018,2025-03-19,Vienna,wide-body,network,afternoon,rain,meal,320,290,830,103,62,13,7.0,64
+95019,2025-03-19,Dortmund,narrow-body,low-cost,morning,rain,meal,144,131,1550,162,27,8,9.4,26
+95020,2025-03-20,Milan,narrow-body,charter,night,clear,snack,144,134,1180,--,29,--,3.8,13
+95021,2025-03-20,Vienna,narrow-body,charter,afternoon,rain,snack,174,159,810,--,7,19,3.9,-1
+95022,2025-03-20,Vienna,narrow-body,low-cost,afternoon,clear,snack,120,112,780,100,16,3,4.0,5
+95023,2025-03-21,Berlin,narrow-body,low-cost,morning,rain,none,180,161,1360,--,4,9,--,4
+95024,2025-03-22,Budapest,narrow-body,charter,afternoon,clear,meal,180,169,580,--,12,9,8.7,23
+95025,2025-03-22,Rome,narrow-body,low-cost,early morning,--,meal,174,162,710,103,6,3,6.9,-9
+95026,2025-03-23,Dortmund,narrow-body,low-cost,evening,rain,meal,76,66,1610,166,4,8,7.2,13
+95027,2025-03-25,Belgrade,narrow-body,charter,morning,rain,snack,144,134,330,64,3,8,2.7,2
+95028,2025-03-25,Rome,narrow-body,low-cost,evening,clear,snack,17400,156,670,89,41,6,2.2,29
+95029,2025-03-27,Munich,narrow-body,low-cost,afternoon,rain,meal,144,132,1060,119,15,6,6.8,1
+95030,2025-03-28,Belgrade,narrow-body,charter,evening,fog,snack,76,70,310,--,15,8,3.5,11
+95031,2025-03-29,Vienna,narrow-body,charter,night,clear,snack,220,188,800,96,15,9,2.4,9
+95032,2025-03-29,Memmingen,narrow-body,low-cost,afternoon,clear,none,180,161,1150,122,0,3,--,-8
+95033,2025-03-30,Munich,narrow-body,network,night,rain,snack,220,201,1060,129,34,3,3.6,30
+95034,2025-03-31,Budapest,narrow-body,low-cost,morning,clear,snack,174,153,560,81,29,9,3.0,22
+95035,2025-04-03,Munich,narrow-body,network,evening,rain,meal,180,165,1050,115,3,9,7.2,-8
+95036,2025-04-03,Munich,narrow-body,charter,early morning,clear,none,144,131,1060,124,13,17,--,2
+95037,2025-04-04,Ljubljana,narrow-body,low-cost,night,rain,meal,180,156,800,99,85,9,8.0,85
+95038,2025-04-04,Basel,narrow-body,charter,morning,rain,snack,220,200,1370,--,0,5,2.4,-3
+95039,2025-04-05,Milan,narrow-body,charter,morning,clear,snack,220,188,1150,121,40,7,4.0,41
+95040,2025-04-06,Memmingen,narrow-body,charter,early morning,clear,snack,180,155,1180,127,0,9,2.9,-23
+95041,2025-04-07,Dortmund,narrow-body,charter,evening,fog,snack,76,65,1570,--,9,9,2.7,14
+95042,2025-04-08,Istanbul,narrow-body,network,night,fog,snack,120,107,540,190,9,4,2.4,5
+95043,2025-04-09,Zurich,narrow-body,network,morning,rain,snack,220,189,1280,139,0,11,2.5,-3
+95044,2025-04-11,Istanbul,narrow-body,charter,early morning,rain,meal,180,161,530,69,15,8,9.1,5
+95045,2025-04-12,Istanbul,narrow-body,charter,afternoon,--,snack,144,132,550,74,35,8,3.0,35
+95046,2025-04-12,Istanbul,narrow-body,low-cost,afternoon,fog,meal,76,69,530,70,15,5,9.2,7
+95047,2025-04-12,Istanbul,narrow-body,charter,afternoon,clear,snack,174,153,540,74,0,--,3.9,-3
+95048,2025-04-13,Istanbul,narrow-body,charter,evening,clear,snack,120,106,520,81,3,5,2.5,-9
+95049,2025-04-16,Berlin,narrow-body,low-cost,afternoon,clear,snack,76,71,1330,139,53,11,3.7,45
+95050,2025-04-16,Ljubljana,narrow-body,charter,night,clear,snack,120,104,790,99,42,--,2.1,40
+95051,2025-04-18,Milan,narrow-body,low-cost,afternoon,clear,none,180,156,1190,129,4,8,--,-5
+95052,2025-04-19,Budapest,narrow-body,charter,evening,clear,snack,144,122,560,78,7,4,3.2,1
+95053,2025-04-20,Munich,narrow-body,charter,early morning,rain,meal,220,192,1050,121,8,6,9.9,-4
+95054,2025-04-20,Munich,narrow-body,low-cost,morning,--,meal,180,154,1070,135,118,27,8.7,102
+95055,2025-04-21,Vienna,narrow-body,charter,evening,snow,meal,120,104,830,97,0,24,9.9,-1
+95056,2025-04-21,Istanbul,narrow-body,charter,morning,--,meal,174,154,530,86,3,12,9.6,-9
+95057,2025-04-24,Istanbul,narrow-body,charter,morning,clear,meal,120,111,530,71,41,10,8.5,36
+95058,2025-04-24,Belgrade,narrow-body,low-cost,afternoon,clear,meal,120,109,320,49,33,3,9.0,26
+95059,2025-04-24,Vienna,narrow-body,charter,afternoon,snow,meal,76,69,800,--,36,5,7.9,31
+95060,2025-04-27,Zurich,narrow-body,charter,night,clear,snack,180,158,1280,--,3,15,2.9,0
+95061,2025-04-28,Dortmund,narrow-body,low-cost,evening,clear,snack,76,69,1560,172,25,6,3.3,24
+95062,2025-04-28,Istanbul,narrow-body,network,morning,rain,snack,120,107,530,71,0,5,2.7,-12
+95063,2025-04-28,Paris,narrow-body,charter,afternoon,clear,snack,220,190,1760,185,0,10,3.9,-8
+95064,2025-04-30,Paris,narrow-body,low-cost,night,clear,none,144,134,1740,183,3,15,--,-5
+95065,2025-04-30,Hamburg,narrow-body,low-cost,evening,rain,meal,174,152,1660,172,12,16,7.7,18
+95066,2025-04-30,Budapest,narrow-body,low-cost,evening,--,snack,180,169,570,74,19,14,3.8,17
+95067,2025-05-04,Budapest,narrow-body,charter,afternoon,rain,meal,220,203,550,--,0,9,8.3,6
+95068,2025-05-04,Belgrade,narrow-body,low-cost,evening,clear,meal,144,135,310,52,0,14,6.0,-4
+95069,2025-05-04,Düsseldorf,narrow-body,charter,morning,rain,snack,180,162,1660,--,25,16,2.8,17
+95070,2025-05-05,Istanbul,narrow-body,charter,morning,clear,snack,180,158,530,64,3,9,3.7,5
+95071,2025-05-06,Budapest,narrow-body,low-cost,afternoon,rain,none,14400,131,540,79,34,24,--,25
+95072,2025-05-06,Paris,narrow-body,low-cost,afternoon,clear,none,220,189,1730,181,11,7,--,7
+95073,2025-05-07,Memmingen,narrow-body,charter,morning,clear,snack,120,104,1140,131,5,4,3.1,0
+95074,2025-05-07,Zurich,narrow-body,charter,morning,clear,snack,220,206,1260,--,21,--,2.9,18
+95075,2025-05-08,Berlin,narrow-body,low-cost,morning,rain,snack,220,193,1340,147,0,--,4.0,-7
+95076,2025-05-08,Vienna,narrow-body,low-cost,night,clear,snack,174,160,810,93,21,8,4.0,17
+95077,2025-05-10,Ljubljana,wide-body,network,morning,rain,meal,288,265,800,96,6,5,8.1,15
+95078,2025-05-11,Vienna,narrow-body,charter,morning,rain,snack,144,123,830,--,0,24,4.0,-13
+95079,2025-05-11,Budapest,narrow-body,low-cost,evening,clear,meal,180,161,540,80,22,5,8.0,10
+95080,2025-05-11,Belgrade,narrow-body,low-cost,evening,clear,snack,180,156,320,47,8,--,2.6,9
+95081,2025-05-12,Istanbul,narrow-body,low-cost,evening,clear,snack,144,124,530,69,26,3,3.5,22
+95082,2025-05-13,Hamburg,narrow-body,low-cost,evening,clear,meal,144,125,1600,167,3,10,8.6,1
+95083,2025-05-13,Istanbul,narrow-body,low-cost,early morning,fog,meal,220,190,520,189,6,7,8.0,7
+95084,2025-05-14,Vienna,narrow-body,network,evening,rain,snack,174,156,830,103,14,--,3.3,11
+95085,2025-05-14,Paris,narrow-body,low-cost,afternoon,rain,snack,220,203,1730,174,7,4,2.6,-2
+95086,2025-05-14,Cologne,narrow-body,low-cost,morning,clear,snack,76,67,1560,171,37,7,2.3,36
+95087,2025-05-16,Munich,narrow-body,low-cost,early morning,--,snack,180,166,1060,126,3,8,2.0,13
+95088,2025-05-17,Budapest,narrow-body,charter,night,clear,snack,180,154,540,--,118,17,2.8,123
+95089,2025-05-17,Belgrade,wide-body,network,morning,fog,snack,296,260,310,56,91,4,4.0,91
+95090,2025-05-19,Belgrade,narrow-body,network,evening,clear,snack,76,67,320,61,10,7,2.7,14
+95091,2025-05-19,Rome,narrow-body,network,night,snow,meal,220,187,710,90,12,20,6.4,10
+95092,2025-05-20,Munich,narrow-body,low-cost,morning,rain,meal,174,158,1100,132,18,6,8.9,6
+95093,2025-05-21,Vienna,narrow-body,low-cost,evening,clear,meal,220,190,790,87,8,3,6.6,2
+95094,2025-05-22,Rome,narrow-body,low-cost,early morning,rain,meal,220,207,700,98,5,5,8.9,-4
+95095,2025-05-23,Rome,narrow-body,network,early morning,clear,snack,76,65,680,88,3,10,2.4,-7
+95096,2025-05-23,Istanbul,narrow-body,low-cost,afternoon,clear,none,220,190,530,77,7,4,--,1
+95097,2025-05-23,Istanbul,narrow-body,charter,early morning,clear,snack,144,124,510,64,21,--,2.8,11
+95098,2025-05-24,Rome,narrow-body,charter,evening,clear,snack,220,203,690,--,7,3,2.2,5
+95099,2025-05-27,Istanbul,narrow-body,charter,morning,clear,snack,174,152,550,66,25,3,2.1,--
+95100,2025-05-29,Belgrade,narrow-body,low-cost,morning,rain,meal,180,155,320,55,0,--,8.5,1
+95101,2025-05-29,Zurich,narrow-body,charter,afternoon,fog,meal,144,132,1260,--,15,3,9.6,8
+95102,2025-05-30,Vienna,narrow-body,charter,morning,clear,meal,120,106,810,--,18,15,9.0,11
+95103,2025-05-31,Budapest,narrow-body,low-cost,early morning,rain,snack,144,124,570,76,25,10,2.7,18
+95104,2025-05-31,Memmingen,narrow-body,low-cost,early morning,snow,meal,174,165,1120,124,3,12,7.4,-9
+95105,2025-06-01,Prague,narrow-body,charter,evening,clear,meal,76,71,1020,117,30,16,8.9,33
+95106,2025-06-01,Hamburg,narrow-body,charter,afternoon,rain,snack,174,153,1660,178,17,18,3.7,11
+95107,2025-06-03,Vienna,wide-body,network,afternoon,clear,meal,309,291,830,105,8,16,6.8,-5
+95108,2025-06-03,Vienna,narrow-body,low-cost,afternoon,rain,snack,120,104,810,100,26,7,2.8,21
+95109,2025-06-04,Budapest,narrow-body,low-cost,afternoon,clear,meal,76,67,560,84,15,7,9.9,7
+95110,2025-06-06,Rome,narrow-body,charter,night,--,snack,144,123,690,83,27,3,2.0,21
+95111,2025-06-07,Istanbul,narrow-body,low-cost,morning,fog,snack,174,150,500,189,0,27,2.6,-2
+95112,2025-06-07,Venice,narrow-body,low-cost,morning,rain,meal,174,163,900,109,16,10,9.9,12
+95113,2025-06-07,Dortmund,narrow-body,charter,morning,fog,snack,144,134,1590,--,9,7,2.8,-2
+95114,2025-06-07,Istanbul,narrow-body,network,early morning,clear,meal,144,136,530,74,4,8,6.3,-5
+95115,2025-06-10,Vienna,narrow-body,charter,morning,fog,snack,180,161,790,--,21,14,3.9,26
+95116,2025-06-11,Milan,narrow-body,network,morning,fog,snack,174,161,1160,142,0,7,2.9,3
+95117,2025-06-11,Milan,narrow-body,low-cost,early morning,fog,meal,174,164,1160,126,0,9,9.4,8
+95118,2025-06-11,Zurich,narrow-body,network,morning,clear,snack,120,111,1250,139,15,3,2.3,10
+95119,2025-06-12,Dortmund,narrow-body,low-cost,morning,clear,snack,76,66,1590,173,6,20,3.4,-1
+95120,2025-06-12,Ljubljana,narrow-body,low-cost,early morning,rain,snack,120,110,760,96,40,6,3.6,49
+95121,2025-06-13,Belgrade,narrow-body,charter,evening,snow,snack,120,109,330,--,5,13,3.4,2
+95122,2025-06-13,Istanbul,wide-body,network,afternoon,clear,snack,335,287,530,68,28,6,2.4,18
+95123,2025-06-14,Belgrade,narrow-body,charter,afternoon,fog,meal,220,204,310,63,0,4,7.9,-10
+95124,2025-06-14,Rome,narrow-body,low-cost,afternoon,clear,meal,120,103,690,--,14,8,9.7,6
+95125,2025-06-14,Istanbul,narrow-body,charter,early morning,clear,meal,174,149,530,74,54,--,9.1,62
+95126,2025-06-14,Belgrade,narrow-body,low-cost,early morning,snow,snack,76,65,330,58,13,10,3.0,6
+95127,2025-06-15,Rome,narrow-body,charter,morning,clear,none,76,66,690,88,0,5,--,5
+95128,2025-06-15,Vienna,narrow-body,low-cost,afternoon,--,snack,174,161,780,96,30,10,4.0,26
+95129,2025-06-16,Istanbul,narrow-body,low-cost,early morning,snow,none,144,129,520,77,23,14,--,10
+95130,2025-06-16,Istanbul,narrow-body,low-cost,early morning,clear,meal,144,128,540,85,45,5,8.1,46
+95131,2025-06-16,Venice,narrow-body,low-cost,afternoon,rain,snack,120,104,900,107,48,13,2.5,39
+95132,2025-06-17,Vienna,narrow-body,charter,afternoon,clear,snack,120,107,790,--,5,10,3.7,-3
+95133,2025-06-17,Belgrade,narrow-body,network,evening,clear,none,220,206,320,--,6,--,--,10
+95134,2025-06-18,Rome,narrow-body,low-cost,early morning,clear,snack,180,161,710,80,7,5,2.7,-2
+95135,2025-06-20,Belgrade,wide-body,network,evening,clear,snack,336,308,330,58,16,10,3.0,1
+95136,2025-06-21,Vienna,narrow-body,low-cost,evening,clear,snack,76,70,800,97,10,13,3.1,8
+95137,2025-06-21,Venice,narrow-body,low-cost,afternoon,clear,meal,174,153,910,111,15,7,7.2,15
+95138,2025-06-26,Venice,narrow-body,low-cost,night,rain,meal,180,161,880,102,24,13,8.2,20
+95139,2025-06-27,Belgrade,narrow-body,charter,evening,clear,none,76,71,310,--,8,--,--,5
+95140,2025-06-27,Paris,narrow-body,low-cost,morning,clear,snack,180,155,1750,179,6,4,3.0,9
+95141,2025-06-29,Istanbul,narrow-body,charter,morning,rain,meal,174,161,520,--,0,4,6.6,-9
+95142,2025-06-30,Vienna,narrow-body,low-cost,afternoon,clear,snack,180,158,830,94,23,6,3.3,12
+95143,2025-06-30,Ljubljana,narrow-body,low-cost,afternoon,rain,snack,76,67,810,93,7,5,3.1,0
+95144,2025-07-01,Milan,narrow-body,low-cost,afternoon,clear,snack,144,131,1100,119,24,8,2.7,20
+95145,2025-07-01,Paris,wide-body,network,evening,rain,snack,333,285,1740,179,3,11,3.9,-3
+95146,2025-07-02,Vienna,narrow-body,charter,early morning,rain,meal,76,65,780,--,13,13,7.8,15
+95147,2025-07-03,Vienna,narrow-body,charter,afternoon,fog,meal,120,105,810,95,0,9,7.0,-6
+95148,2025-07-03,Budapest,narrow-body,low-cost,morning,snow,meal,220,203,560,80,14,16,8.6,0
+95149,2025-07-04,Istanbul,narrow-body,low-cost,afternoon,clear,meal,180,159,540,77,6,14,9.0,-2
+95150,2025-07-05,Vienna,narrow-body,charter,afternoon,--,snack,144,128,820,105,5,10,3.1,8
+95151,2025-07-05,Vienna,narrow-body,low-cost,morning,snow,none,144,129,790,92,30,15,--,20
+95152,2025-07-06,Zurich,narrow-body,charter,evening,clear,meal,180,169,1260,143,39,4,7.7,39
+95153,2025-07-06,Istanbul,narrow-body,charter,morning,clear,snack,120,111,540,79,21,3,2.0,13
+95154,2025-07-07,Milan,narrow-body,network,afternoon,clear,snack,76,69,1170,124,13,14,2.2,2
+95155,2025-07-07,Belgrade,narrow-body,charter,morning,fog,snack,174,164,330,53,31,6,3.6,23
+95156,2025-07-07,Istanbul,narrow-body,network,evening,rain,snack,220,189,540,71,14,5,2.8,10
+95157,2025-07-10,Vienna,narrow-body,network,morning,snow,none,18000,163,790,93,7,4,--,8
+95158,2025-07-11,Belgrade,narrow-body,low-cost,afternoon,--,snack,180,157,330,52,14,4,2.1,-1
+95159,2025-07-14,Ljubljana,narrow-body,charter,afternoon,fog,snack,174,164,770,--,4,11,2.4,10
+95160,2025-07-15,Venice,narrow-body,charter,night,clear,meal,76,67,880,110,0,12,7.1,4
+95161,2025-07-16,Istanbul,narrow-body,charter,evening,rain,snack,120,113,510,73,0,13,3.0,1
+95162,2025-07-16,Istanbul,narrow-body,low-cost,night,rain,snack,76,68,520,67,6,16,3.1,-6
+95163,2025-07-18,Basel,narrow-body,charter,early morning,clear,snack,120,106,1350,148,5,3,3.2,-2
+95164,2025-07-19,Belgrade,narrow-body,low-cost,afternoon,clear,snack,120,106,320,58,65,14,2.9,67
+95165,2025-07-21,Munich,narrow-body,charter,morning,--,snack,76,66,1070,--,0,12,3.6,3
+95166,2025-07-22,Vienna,narrow-body,low-cost,morning,rain,snack,180,157,780,104,3,16,2.6,-15
+95167,2025-07-22,Vienna,wide-body,network,afternoon,clear,none,300,275,810,99,2,25,--,-5
+95168,2025-07-22,Vienna,narrow-body,charter,morning,clear,snack,76,66,820,102,7,5,2.5,-3
+95169,2025-07-22,Rome,narrow-body,charter,early morning,snow,snack,120,113,710,--,7,6,3.8,13
+95170,2025-07-22,Vienna,narrow-body,network,afternoon,clear,snack,220,205,800,95,7,5,3.2,9
+95171,2025-07-24,Zurich,narrow-body,charter,evening,clear,meal,144,131,1280,140,19,11,9.5,16
+95172,2025-07-24,Graz,narrow-body,charter,night,clear,none,220,199,790,89,71,7,--,75
+95173,2025-07-25,Memmingen,narrow-body,charter,afternoon,clear,snack,174,163,1140,--,3,23,3.3,-1
+95174,2025-07-25,Venice,narrow-body,charter,morning,clear,snack,174,165,910,115,39,8,3.3,25
+95175,2025-07-25,Hamburg,narrow-body,charter,afternoon,clear,snack,220,208,1690,182,16,3,3.9,10
+95176,2025-07-26,Dortmund,narrow-body,network,afternoon,clear,none,220,200,1590,169,4,12,--,-1
+95177,2025-07-27,Istanbul,narrow-body,charter,evening,clear,meal,144,136,520,--,5,7,8.4,5
+95178,2025-07-27,Vienna,narrow-body,low-cost,afternoon,clear,none,76,66,790,102,2,4,--,-9
+95179,2025-07-28,Vienna,narrow-body,low-cost,morning,clear,meal,174,156,800,94,12,12,7.3,6
+95180,2025-07-30,Munich,narrow-body,charter,morning,rain,none,180,165,1080,--,13,12,--,12
+95181,2025-07-30,Nuremberg,narrow-body,charter,afternoon,snow,snack,220,207,1150,137,5,11,3.1,-7
+95182,2025-07-31,Istanbul,narrow-body,low-cost,evening,--,meal,174,158,530,78,22,12,7.3,16
+95183,2025-07-31,Milan,narrow-body,charter,early morning,clear,meal,76,66,1160,133,9,15,8.6,16
+95184,2025-08-02,Vienna,narrow-body,network,afternoon,clear,none,120,110,810,103,0,11,--,-5
+95185,2025-08-03,Belgrade,narrow-body,low-cost,morning,rain,snack,76,72,310,61,8,14,3.3,-6
+95186,2025-08-06,Vienna,narrow-body,low-cost,night,fog,none,180,154,790,99,10,7,--,9
+95187,2025-08-09,Vienna,narrow-body,charter,evening,snow,snack,144,130,790,--,38,16,3.6,31
+95188,2025-08-09,Frankfurt,narrow-body,low-cost,afternoon,clear,meal,174,153,1360,157,0,6,7.2,-5
+95189,2025-08-13,Paris,narrow-body,charter,early morning,fog,meal,220,199,1780,--,0,18,8.6,-5
+95190,2025-08-13,Istanbul,narrow-body,low-cost,evening,clear,none,120,106,540,78,18,5,--,20
+95191,2025-08-14,Munich,narrow-body,network,afternoon,rain,snack,76,71,1080,124,33,8,2.5,28
+95192,2025-08-14,Istanbul,narrow-body,low-cost,morning,rain,snack,220,196,540,78,0,10,3.3,-6
+95193,2025-08-15,Graz,wide-body,network,evening,rain,meal,284,252,750,90,8,3,7.2,9
+95194,2025-08-15,Vienna,narrow-body,low-cost,early morning,--,meal,76,70,780,101,7,8,6.2,-1
+95195,2025-08-16,Istanbul,narrow-body,network,morning,fog,meal,174,155,520,75,30,9,6.0,20
+95196,2025-08-16,Istanbul,narrow-body,charter,afternoon,clear,meal,220,203,550,79,14,28,6.1,12
+95197,2025-08-17,Belgrade,narrow-body,network,early morning,clear,meal,76,68,320,52,17,5,9.5,8
+95198,2025-08-17,Vienna,narrow-body,low-cost,evening,clear,snack,120,112,800,102,2,5,3.0,-8
+95199,2025-08-17,Ljubljana,narrow-body,low-cost,early morning,fog,snack,76,66,810,97,0,20,3.6,2
+95200,2025-08-19,Eindhoven,narrow-body,low-cost,afternoon,rain,meal,180,163,1690,183,20,13,6.2,15
+95201,2025-08-20,Zurich,narrow-body,network,morning,clear,none,220,194,1240,136,0,3,--,-5
+95202,2025-08-20,Memmingen,narrow-body,charter,morning,rain,meal,144,136,1150,125,12,8,9.4,10
+95203,2025-08-21,Istanbul,narrow-body,low-cost,early morning,rain,snack,174,157,520,63,0,13,2.5,-8
+95204,2025-08-22,Belgrade,narrow-body,charter,early morning,snow,snack,76,68,310,51,17,11,3.8,7
+95205,2025-08-22,Bologna,narrow-body,low-cost,morning,clear,snack,144,133,910,112,10,9,3.8,11
+95206,2025-08-24,Budapest,narrow-body,charter,evening,rain,meal,220,198,580,--,25,3,8.0,16
+95207,2025-08-25,Ljubljana,narrow-body,low-cost,early morning,clear,snack,76,70,810,99,14,10,3.5,10
+95208,2025-08-25,Vienna,narrow-body,low-cost,morning,clear,meal,120,113,780,99,7,6,7.0,4
+95209,2025-08-26,Istanbul,narrow-body,charter,evening,clear,snack,76,68,520,--,0,5,3.6,-9
+95210,2025-08-26,Budapest,narrow-body,network,afternoon,clear,snack,144,130,570,79,4,10,2.3,-7
+95211,2025-08-29,Istanbul,narrow-body,charter,night,clear,meal,144,136,540,70,12,22,7.2,16
+95212,2025-08-29,Rome,narrow-body,low-cost,afternoon,clear,meal,76,70,700,85,4,19,9.6,-6
+95213,2025-08-30,Berlin,narrow-body,low-cost,afternoon,clear,none,120,108,1380,151,11,11,--,-12
+95214,2025-08-31,Zurich,narrow-body,low-cost,early morning,rain,none,76,65,1250,138,16,7,--,19
+95215,2025-09-03,Belgrade,narrow-body,low-cost,morning,clear,snack,174,165,330,51,21,5,2.4,16
+95216,2025-09-06,Memmingen,narrow-body,low-cost,night,rain,snack,76,68,1140,137,7,3,3.3,-2
+95217,2025-09-07,Istanbul,narrow-body,charter,afternoon,clear,none,120,110,550,69,8,11,--,0
+95218,2025-09-08,Belgrade,narrow-body,low-cost,evening,clear,snack,174,157,320,52,27,18,3.0,19
+95219,2025-09-08,Venice,narrow-body,network,afternoon,clear,none,180,156,890,94,0,16,--,-2
+95220,2025-09-09,Istanbul,narrow-body,network,early morning,fog,meal,120,114,530,183,21,5,8.6,10
+95221,2025-09-09,Belgrade,narrow-body,low-cost,afternoon,clear,none,144,130,310,49,55,8,--,43
+95222,2025-09-10,Brussels,narrow-body,charter,evening,--,meal,120,107,1640,172,12,4,9.7,2
+95223,2025-09-10,Memmingen,narrow-body,low-cost,afternoon,clear,snack,144,129,1160,--,21,9,3.2,21
+95224,2025-09-10,Ljubljana,narrow-body,charter,morning,fog,meal,76,68,780,87,4,3,8.4,10
+95225,2025-09-10,Munich,narrow-body,network,afternoon,clear,snack,174,154,1070,123,0,4,3.7,3
+95226,2025-09-11,Pisa,narrow-body,low-cost,night,clear,none,76,70,1030,118,0,9,--,-1
+95227,2025-09-12,Zurich,narrow-body,low-cost,evening,clear,snack,180,163,1280,140,9,6,3.8,3
+95228,2025-09-18,Venice,narrow-body,network,night,clear,meal,174,162,890,108,26,25,9.2,22
+95229,2025-09-19,Rome,narrow-body,charter,afternoon,clear,snack,120,105,700,--,16,17,2.1,0
+95230,2025-09-19,Istanbul,narrow-body,low-cost,morning,rain,meal,180,164,530,68,9,6,6.5,1
+95231,2025-09-22,Paris,wide-body,network,evening,rain,snack,309,291,1740,182,28,10,2.1,15
+95232,2025-09-22,Dortmund,narrow-body,low-cost,afternoon,clear,snack,180,170,1580,164,25,8,3.8,18
+95233,2025-09-24,Zurich,narrow-body,low-cost,morning,clear,snack,120,112,1250,137,50,5,3.9,44
+95234,2025-09-28,Memmingen,narrow-body,low-cost,early morning,--,meal,174,164,1120,122,0,--,9.9,-14
+95235,2025-09-28,Belgrade,narrow-body,low-cost,evening,clear,meal,120,112,310,53,30,12,7.1,33
+95236,2025-09-29,Rome,narrow-body,charter,morning,snow,snack,144,136,660,86,9,6,3.0,13
+95237,2025-09-29,Istanbul,narrow-body,low-cost,morning,clear,snack,76,66,530,64,4,4,2.6,8
+95238,2025-09-30,Budapest,narrow-body,charter,evening,clear,snack,180,160,530,79,16,--,2.2,13
+95239,2025-10-02,Munich,narrow-body,low-cost,evening,rain,snack,76,70,1080,120,6,3,3.8,3
+95240,2025-10-04,Belgrade,narrow-body,network,early morning,clear,none,220,208,320,58,0,5,--,-13
+95241,2025-10-06,Memmingen,narrow-body,network,early morning,clear,meal,17400,157,1140,126,0,18,6.2,-8
+95242,2025-10-07,Belgrade,narrow-body,low-cost,afternoon,clear,meal,220,204,320,48,51,13,6.3,51
+95243,2025-10-07,Vienna,narrow-body,charter,early morning,snow,snack,76,72,820,97,44,11,2.3,38
+95244,2025-10-09,Istanbul,narrow-body,charter,evening,clear,meal,180,165,520,71,8,8,6.6,3
+95245,2025-10-10,Vienna,narrow-body,low-cost,afternoon,rain,snack,180,157,780,98,0,6,3.3,-12
+95246,2025-10-10,Venice,narrow-body,charter,afternoon,clear,snack,120,113,900,103,0,8,3.1,-7
+95247,2025-10-10,Belgrade,narrow-body,low-cost,early morning,rain,snack,120,104,310,55,13,8,2.2,5
+95248,2025-10-12,Istanbul,narrow-body,charter,night,rain,snack,120,113,540,--,3,6,3.2,-2
+95249,2025-10-13,Rome,narrow-body,low-cost,early morning,rain,snack,144,130,670,83,99,6,3.8,99
+95250,2025-10-13,Vienna,narrow-body,charter,evening,clear,none,220,195,800,--,0,26,--,-10
+95251,2025-10-15,Milan,narrow-body,network,afternoon,clear,snack,180,160,1140,126,7,4,2.2,-10
+95252,2025-10-19,Memmingen,narrow-body,low-cost,evening,clear,snack,174,150,1130,129,21,4,2.3,20
+95253,2025-10-21,Budapest,narrow-body,low-cost,early morning,snow,meal,120,108,550,66,0,10,8.9,-5
+95254,2025-10-23,Rome,narrow-body,network,afternoon,--,snack,174,157,680,91,5,14,3.6,-2
+95255,2025-10-25,Rome,narrow-body,low-cost,morning,rain,snack,76,67,690,80,0,--,2.4,--
+95256,2025-10-26,Ljubljana,narrow-body,low-cost,early morning,clear,meal,144,130,780,95,79,32,6.5,79
+95257,2025-10-27,Venice,narrow-body,low-cost,afternoon,rain,meal,76,65,920,105,8,4,7.7,2
+95258,2025-10-27,Düsseldorf,narrow-body,low-cost,night,clear,snack,76,71,1550,155,20,8,2.2,11
+95259,2025-10-28,Budapest,narrow-body,charter,morning,clear,meal,144,126,570,82,11,9,8.9,-3
+95260,2025-10-28,Belgrade,narrow-body,low-cost,early morning,fog,meal,120,112,320,58,0,11,8.5,4
+95261,2025-10-29,Dortmund,narrow-body,low-cost,night,clear,meal,120,104,1630,172,44,18,7.4,37
+95262,2025-10-29,Vienna,narrow-body,network,evening,--,meal,120,111,800,--,19,7,6.7,20
+95263,2025-10-30,Budapest,narrow-body,charter,afternoon,rain,snack,76,67,570,75,7,3,2.4,-5
+95264,2025-10-31,Istanbul,narrow-body,low-cost,morning,rain,meal,180,166,530,73,14,5,9.9,6
+95265,2025-10-31,Vienna,narrow-body,low-cost,evening,clear,snack,220,204,800,91,11,9,2.9,-6
+95266,2025-11-01,Memmingen,narrow-body,network,night,rain,snack,76,71,1180,131,10,14,2.1,11
+95267,2025-11-01,Munich,narrow-body,network,early morning,clear,meal,144,123,1070,120,13,6,7.0,10
+95268,2025-11-01,Rome,narrow-body,network,afternoon,clear,snack,174,161,680,86,9,9,3.9,--
+95269,2025-11-01,Prague,narrow-body,low-cost,morning,clear,snack,220,193,970,113,9,--,3.9,12
+95270,2025-11-01,Ljubljana,narrow-body,charter,afternoon,rain,none,76,68,800,97,3,--,--,8
+95271,2025-11-02,Vienna,narrow-body,network,morning,clear,snack,76,66,810,101,10,9,2.6,2
+95272,2025-11-03,Belgrade,narrow-body,network,afternoon,clear,snack,120,107,310,53,0,7,2.5,-8
+95273,2025-11-05,Frankfurt,narrow-body,network,early morning,clear,snack,180,164,1360,154,11,11,3.2,5
+95274,2025-11-05,Rome,narrow-body,network,afternoon,rain,snack,144,128,710,90,8,8,3.2,-6
+95275,2025-11-06,Hamburg,narrow-body,charter,afternoon,rain,meal,144,129,1670,178,0,9,6.9,1
+95276,2025-11-07,Dortmund,narrow-body,network,evening,rain,snack,76,66,1650,178,7,3,3.3,12
+95277,2025-11-08,Dortmund,narrow-body,low-cost,early morning,rain,snack,174,150,1610,174,0,9,3.8,-9
+95278,2025-11-08,Belgrade,narrow-body,low-cost,afternoon,rain,none,220,189,310,59,0,21,--,-9
+95279,2025-11-09,Basel,narrow-body,low-cost,morning,clear,snack,220,198,1310,144,18,4,2.3,22
+95280,2025-11-09,Zurich,narrow-body,network,morning,clear,snack,174,150,1290,143,16,13,3.9,12
+95281,2025-11-10,Munich,narrow-body,charter,evening,clear,snack,76,71,1070,--,17,20,3.2,12
+95282,2025-11-10,Venice,narrow-body,low-cost,morning,--,snack,76,70,930,109,5,7,3.7,-8
+95283,2025-11-10,Vienna,narrow-body,charter,night,clear,snack,180,170,790,--,158,19,3.9,153
+95284,2025-11-11,Rome,narrow-body,low-cost,afternoon,clear,snack,144,127,690,74,0,25,3.7,-3
+95285,2025-11-11,Paris,narrow-body,charter,morning,snow,snack,174,160,1810,201,13,8,2.6,--
+95286,2025-11-11,Bologna,narrow-body,network,morning,fog,snack,180,165,900,96,33,--,2.3,25
+95287,2025-11-13,Rome,narrow-body,charter,night,clear,snack,180,167,670,90,12,--,3.6,17
+95288,2025-11-13,Memmingen,narrow-body,charter,evening,clear,meal,174,161,1150,--,5,11,9.6,4
+95289,2025-11-17,Prague,narrow-body,low-cost,morning,clear,meal,120,110,990,111,0,9,7.6,-21
+95290,2025-11-20,Vienna,narrow-body,charter,morning,snow,meal,174,160,750,--,5,18,8.8,-3
+95291,2025-11-21,Budapest,narrow-body,low-cost,evening,snow,snack,174,157,560,72,6,--,3.9,-5
+95292,2025-11-23,Frankfurt,narrow-body,network,afternoon,clear,meal,144,126,1370,153,2,18,6.3,-10
+95293,2025-11-24,Istanbul,narrow-body,network,morning,clear,snack,120,106,540,69,65,3,2.7,65
+95294,2025-11-26,Istanbul,narrow-body,network,early morning,clear,meal,174,150,520,78,15,45,6.2,13
+95295,2025-11-27,Frankfurt,narrow-body,charter,morning,rain,meal,120,107,1380,152,0,9,9.7,-6
+95296,2025-11-27,Vienna,narrow-body,low-cost,night,clear,snack,180,160,760,100,3,3,2.7,--
+95297,2025-11-28,Belgrade,narrow-body,low-cost,night,rain,snack,120,109,330,52,25,14,2.3,--
+95298,2025-11-29,Berlin,narrow-body,low-cost,early morning,clear,meal,220,200,1340,147,10,8,6.8,9
+95299,2025-11-30,Paris,narrow-body,charter,afternoon,rain,snack,120,107,1700,182,4,--,2.6,7
+95300,2025-11-30,Istanbul,narrow-body,low-cost,night,clear,snack,120,104,530,76,24,17,3.5,7
+95301,2025-12-01,Istanbul,narrow-body,low-cost,morning,clear,snack,76,69,530,68,6,11,2.4,12
+95302,2025-12-02,Munich,narrow-body,network,evening,clear,snack,76,65,1010,105,52,4,2.9,--
+95303,2025-12-02,Vienna,narrow-body,low-cost,morning,fog,snack,174,162,820,105,52,13,3.4,47
+95304,2025-12-06,Istanbul,narrow-body,low-cost,afternoon,clear,snack,120,102,550,70,0,18,2.9,-3
+95305,2025-12-07,Belgrade,narrow-body,charter,early morning,rain,none,220,193,320,--,11,11,--,9
+95306,2025-12-07,Belgrade,narrow-body,low-cost,morning,clear,snack,180,169,330,53,0,10,3.9,4
+95307,2025-12-08,Memmingen,narrow-body,charter,night,clear,meal,120,105,1140,--,6,5,7.4,-5
+95308,2025-12-08,Vienna,narrow-body,low-cost,early morning,clear,meal,220,197,780,91,21,4,9.0,19
+95309,2025-12-08,Vienna,wide-body,network,evening,clear,snack,282,248,810,99,11,5,3.2,3
+95310,2025-12-09,Memmingen,narrow-body,network,morning,clear,snack,174,161,1210,136,19,13,2.4,14
+95311,2025-12-10,Budapest,narrow-body,charter,morning,clear,snack,180,169,560,--,0,32,2.7,-9
+95312,2025-12-11,Vienna,narrow-body,network,afternoon,rain,meal,144,126,790,87,3,15,7.9,-4
+95313,2025-12-12,Budapest,narrow-body,charter,morning,clear,snack,180,168,550,--,0,6,3.3,-3
+95314,2025-12-13,Istanbul,narrow-body,charter,morning,rain,meal,174,148,530,79,0,3,7.0,-5
+95315,2025-12-14,Budapest,narrow-body,low-cost,early morning,rain,snack,76,72,560,74,14,11,2.6,2
+95316,2025-12-15,Memmingen,narrow-body,low-cost,night,clear,none,180,161,1130,123,10,3,--,13
+95317,2025-12-15,Paris,narrow-body,low-cost,afternoon,clear,snack,174,150,1780,179,16,10,3.2,8
+95318,2025-12-16,Vienna,narrow-body,charter,morning,clear,snack,174,165,790,106,0,15,2.0,-5
+95319,2025-12-16,Vienna,narrow-body,low-cost,morning,snow,snack,144,130,810,104,0,15,3.3,-13
+95320,2025-12-17,Ljubljana,narrow-body,charter,afternoon,clear,snack,120,110,760,--,9,17,3.6,0
+95321,2025-12-17,Belgrade,narrow-body,charter,afternoon,rain,meal,144,125,320,50,2,6,7.6,-1
+95322,2025-12-18,Istanbul,narrow-body,charter,evening,snow,snack,144,137,520,75,12,4,3.9,-5
+95323,2025-12-20,Istanbul,narrow-body,low-cost,morning,clear,snack,120,102,530,79,6,16,3.0,2
+95324,2025-12-20,Milan,narrow-body,charter,evening,clear,meal,76,67,1160,120,24,15,8.4,16
+95325,2025-12-21,Rome,narrow-body,charter,afternoon,rain,meal,120,103,700,--,6,14,7.6,-4
+95326,2025-12-21,Vienna,narrow-body,low-cost,night,rain,meal,174,150,800,93,96,--,7.2,86
+95327,2025-12-22,Munich,narrow-body,low-cost,early morning,clear,snack,174,163,1060,114,16,10,3.5,5
+95328,2025-12-24,Vienna,wide-body,network,evening,rain,snack,289,248,790,105,15,8,2.4,11
+95329,2025-12-24,Istanbul,narrow-body,charter,afternoon,clear,meal,144,130,520,78,41,4,8.9,35
+95330,2025-12-24,Vienna,narrow-body,low-cost,evening,clear,snack,144,126,820,104,0,27,3.7,1
+95331,2025-12-25,Budapest,narrow-body,charter,early morning,rain,meal,180,160,570,--,8,15,8.9,2
+95332,2025-12-25,Ljubljana,narrow-body,network,night,clear,snack,144,127,750,92,12,9,4.0,10
+95333,2025-12-27,Budapest,narrow-body,low-cost,afternoon,clear,snack,174,153,560,81,6,8,3.3,10
+95334,2025-12-27,Belgrade,narrow-body,charter,evening,rain,snack,76,68,320,56,21,4,2.7,16
+95335,2025-12-27,Vienna,narrow-body,low-cost,afternoon,rain,snack,76,65,790,--,3,17,2.9,-3
+95336,2025-12-28,Lisbon,narrow-body,charter,morning,clear,meal,144,134,2600,--,4,21,7.1,10
+95337,2025-12-28,Istanbul,narrow-body,network,early morning,clear,snack,180,159,520,--,126,17,3.6,120
+95338,2025-12-30,Vienna,narrow-body,charter,early morning,rain,meal,76,68,780,--,24,5,9.9,6
+95339,2026-01-01,Zurich,narrow-body,low-cost,afternoon,clear,meal,174,165,1230,143,14,4,8.4,12
+95340,2026-01-01,Belgrade,narrow-body,charter,evening,clear,snack,174,160,320,59,9,16,3.8,-4
+95341,2026-01-04,Lisbon,narrow-body,low-cost,morning,clear,meal,76,67,2660,263,0,10,7.3,-13
+95342,2026-01-06,Budapest,narrow-body,network,night,rain,snack,174,155,560,69,0,7,3.1,-4
+95343,2026-01-09,Istanbul,narrow-body,low-cost,morning,clear,snack,174,149,540,61,9,10,3.8,-4
+95344,2026-01-10,Istanbul,narrow-body,charter,night,rain,snack,120,105,530,--,0,55,3.6,4
+95345,2026-01-10,Belgrade,narrow-body,low-cost,afternoon,clear,none,76,71,320,59,8,8,--,3
+95346,2026-01-10,Vienna,narrow-body,charter,evening,fog,snack,180,159,780,--,25,4,2.4,23
+95347,2026-01-10,Budapest,narrow-body,low-cost,early morning,snow,snack,220,201,560,84,20,32,3.5,23
+95348,2026-01-11,Istanbul,narrow-body,charter,morning,rain,meal,120,108,520,--,0,6,6.6,-4
+95349,2026-01-11,Istanbul,narrow-body,network,early morning,clear,snack,144,135,530,74,6,13,3.5,19
+95350,2026-01-12,Hamburg,narrow-body,low-cost,early morning,clear,snack,76,66,1670,171,79,11,2.9,71
+95351,2026-01-12,Istanbul,narrow-body,charter,evening,clear,snack,220,195,540,--,38,3,3.2,37
+95352,2026-01-13,Hamburg,narrow-body,low-cost,early morning,rain,snack,144,129,1680,175,3,58,2.2,2
+95353,2026-01-15,Copenhagen,narrow-body,low-cost,early morning,clear,none,180,165,1710,178,7,13,--,6
+95354,2026-01-16,Istanbul,narrow-body,charter,afternoon,clear,meal,220,192,520,--,18,3,8.7,15
+95355,2026-01-17,Munich,narrow-body,low-cost,afternoon,clear,snack,120,110,1040,120,0,20,3.7,-10
+95356,2026-01-18,Paris,narrow-body,network,morning,clear,snack,76,68,1700,180,2,15,3.2,2
+95357,2026-01-18,Rome,wide-body,network,afternoon,clear,snack,333,294,680,89,23,18,2.1,8
+95358,2026-01-19,Istanbul,narrow-body,charter,afternoon,clear,snack,174,149,530,--,33,7,3.8,31
+95359,2026-01-19,Vienna,narrow-body,charter,morning,clear,snack,180,166,800,100,6,3,2.7,14
+95360,2026-01-20,Vienna,narrow-body,charter,early morning,clear,snack,174,157,790,--,4,12,3.0,3
+95361,2026-01-22,Istanbul,narrow-body,network,afternoon,clear,snack,180,154,520,73,8,8,3.0,4
+95362,2026-01-22,Lisbon,narrow-body,low-cost,night,rain,snack,180,160,2700,274,20,16,2.4,25
+95363,2026-01-23,Munich,narrow-body,low-cost,early morning,clear,snack,76,65,1050,111,6,16,4.0,-6
+95364,2026-01-24,Budapest,narrow-body,low-cost,evening,fog,snack,180,159,540,71,13,7,3.9,13
+95365,2026-01-27,Istanbul,narrow-body,network,afternoon,clear,none,174,154,530,70,10,7,--,4
+95366,2026-01-27,Copenhagen,narrow-body,low-cost,evening,fog,snack,120,106,1710,182,0,13,2.9,0
+95367,2026-01-27,Memmingen,narrow-body,charter,evening,clear,none,120,105,1140,--,9,6,--,6
+95368,2026-01-28,Vienna,narrow-body,charter,morning,clear,snack,180,156,790,108,17,28,2.8,9
+95369,2026-01-28,Istanbul,narrow-body,charter,morning,fog,snack,144,129,520,69,0,17,2.3,-14
+95370,2026-01-28,Hamburg,narrow-body,low-cost,evening,clear,snack,174,150,1710,--,13,10,3.9,4
+95371,2026-01-29,Rome,narrow-body,charter,afternoon,clear,none,144,129,650,84,0,22,--,-17
+95372,2026-01-29,Munich,narrow-body,low-cost,evening,clear,none,76,69,1080,138,7,6,--,1
+95373,2026-01-30,Paris,narrow-body,network,afternoon,clear,snack,174,160,1700,190,29,6,4.0,24
+95374,2026-01-30,Ljubljana,narrow-body,network,morning,clear,none,174,157,790,94,22,5,--,23
+95375,2026-02-02,Istanbul,narrow-body,charter,early morning,fog,snack,174,153,520,--,10,3,3.1,1
+95376,2026-02-03,Istanbul,narrow-body,low-cost,morning,snow,snack,76,67,520,73,0,4,3.8,-14
+95377,2026-02-06,Istanbul,narrow-body,charter,afternoon,clear,snack,120,113,500,75,18,7,3.2,6
+95378,2026-02-06,Dortmund,narrow-body,charter,morning,fog,snack,180,161,1570,167,9,5,2.5,--
+95379,2026-02-07,Venice,narrow-body,low-cost,afternoon,snow,snack,144,125,870,104,21,3,3.8,18
+95380,2026-02-08,Munich,narrow-body,charter,evening,clear,none,144,129,1060,129,1,5,--,-3
+95381,2026-02-09,Istanbul,narrow-body,low-cost,afternoon,clear,none,76,68,530,68,0,10,--,2
+95382,2026-02-09,Istanbul,narrow-body,low-cost,afternoon,clear,meal,180,154,520,77,94,3,9.8,87
+95383,2026-02-11,Belgrade,narrow-body,network,morning,rain,snack,174,154,300,47,22,9,2.6,24
+95384,2026-02-12,Vienna,narrow-body,low-cost,evening,clear,none,76,67,780,98,28,56,--,22
+95385,2026-02-13,Memmingen,narrow-body,charter,afternoon,snow,none,120,103,1160,138,0,13,--,0
+95386,2026-02-17,Lisbon,narrow-body,low-cost,evening,snow,snack,144,129,2630,266,5,15,3.2,-4
+95387,2026-02-17,Istanbul,narrow-body,low-cost,night,clear,snack,120,107,530,77,40,7,3.2,31
+95388,2026-02-18,Milan,narrow-body,charter,early morning,clear,meal,220,195,1130,--,10,3,9.4,2
+95389,2026-02-20,Istanbul,narrow-body,network,evening,rain,snack,180,157,530,79,21,--,3.3,16
+95390,2026-02-20,Dortmund,narrow-body,charter,evening,clear,snack,120,102,1580,157,0,13,2.8,2
+95391,2026-02-21,Vienna,narrow-body,charter,early morning,clear,meal,76,70,820,106,16,3,8.7,-2
+95392,2026-02-23,Dortmund,narrow-body,low-cost,early morning,clear,meal,220,203,1600,160,31,9,6.5,20
+95393,2026-02-23,Memmingen,narrow-body,low-cost,morning,clear,snack,174,152,1170,123,0,16,3.7,-2
+95394,2026-02-24,Budapest,narrow-body,low-cost,afternoon,clear,none,220,191,550,83,0,6,--,0
+95395,2026-02-24,Ljubljana,narrow-body,low-cost,early morning,clear,none,220,194,780,94,22,8,--,15
+95396,2026-02-25,Istanbul,narrow-body,charter,early morning,clear,none,174,158,530,--,10,7,--,13
+95397,2026-02-26,Milan,narrow-body,network,evening,clear,none,144,132,1140,130,57,9,--,56
+95398,2026-02-26,Zurich,narrow-body,low-cost,afternoon,clear,snack,180,168,1260,147,0,9,3.6,-5
+95399,2026-02-26,Istanbul,narrow-body,charter,afternoon,clear,meal,144,128,520,--,4,14,9.5,3
+95400,2026-02-27,Istanbul,narrow-body,low-cost,night,clear,none,174,162,520,77,0,3,--,8
