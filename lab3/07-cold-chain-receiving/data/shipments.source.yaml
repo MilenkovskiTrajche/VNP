@@ -1,0 +1,6 @@
+file: shipments.csv
+origin: >
+  Generated for the course by exercises/scripts/generate_lab_03.py. The records,
+  measurements, and outcomes are synthetic.
+license: CC0 1.0 Universal (public domain dedication).
+retrieved: 2026-12-05
